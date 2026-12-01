@@ -18,7 +18,7 @@ FROM ghcr.io/roadrunner-server/roadrunner:2.12.3 as roadrunner
 FROM public.ecr.aws/composer/composer:2.11 as composer
 
 # build application runtime
-FROM public.ecr.aws/docker/library/php:8.5.6-alpine as runtime
+FROM public.ecr.aws/docker/library/php:8.6.0-alpine as runtime
 
 # install composer
 COPY --from=composer /usr/bin/composer /usr/bin/composer
